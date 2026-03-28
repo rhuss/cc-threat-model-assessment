@@ -87,18 +87,23 @@ jira init
 
 ## Installation
 
+**Via Marketplace (recommended):**
+
 ```bash
-# Clone the marketplace
-cd ~/Development
-git clone https://github.com/rhuss/rhuss-claude-marketplace.git
+# Add the marketplace (once)
+/plugin marketplace add rhuss/cc-rhuss-marketplace
 
 # Install the plugin
-mkdir -p ~/.claude/plugins
-ln -s ~/Development/rhuss-claude-marketplace/threat-model-assessment \
-      ~/.claude/plugins/threat-model-assessment
+/plugin install threat-model-assessment@cc-rhuss-marketplace
 ```
 
-The plugin will be available as `/threat-model-assessment` after restarting Claude Code.
+**From source:**
+
+```bash
+git clone https://github.com/rhuss/cc-threat-model-assessment.git
+cd cc-threat-model-assessment
+make install
+```
 
 ## Configure JIRA (Optional)
 
